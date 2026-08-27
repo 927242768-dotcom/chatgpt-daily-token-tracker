@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Local/private runtime data
+data/
+config/
+bin/
+.env
+
+# Local development/runtime artifacts
+.devspace-computer/
+nul
+diagnose-ngrok.ps1
+parse-check.ps1
+src/public-tunnel.js
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
